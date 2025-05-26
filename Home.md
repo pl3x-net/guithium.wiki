@@ -1,6 +1,6 @@
 <div align="center">
 
 Documentation has moved to<br>
-https://billygalbreath.github.io/guithium/
+https://guithium.pl3x.net/
 
 </div>
